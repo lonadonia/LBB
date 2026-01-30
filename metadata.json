@@ -1,0 +1,7 @@
+{
+  "name": "LBB - Professional Hospitality Decision Tool",
+  "description": "A high-end B2B SaaS platform for hospitality professionals to optimize wine lists, secure margins, and streamline purchasing decisions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
